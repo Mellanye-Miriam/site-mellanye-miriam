@@ -1,0 +1,129 @@
+header{
+    background-color: green;
+    text-align: center;
+    color: white;
+    margin: auto;
+    width: 90%;
+    padding: 15px;
+}
+.links{
+    border: 2px solid white;
+    border-radius: 30px;
+    width: 300px;
+    margin: auto;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+body{
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    max-width: 1280px;
+    margin: auto;
+    background-color: black;
+}
+.caixa_principal{
+    display: flex;
+    background-color: black;
+    gap: 25px;
+    padding: 15px;
+    justify-content: center;
+}
+img{
+    height: 400px;
+    width: 300px;
+
+}
+h1{
+    color: white;
+    text-align: center;
+}
+.card:hover{
+    background-color: rgba(255, 255, 0, 0.75)
+}
+
+.card{
+    background-color: rgba(0, 128, 0, 0.545);
+    width: 300px;
+    border-radius: 25px;
+    border: solid rgba(72, 255, 0, 0.727);
+    text-align: center;
+    color: white;
+    
+}
+.caixa_principal2{
+    display: flex;
+    background-color: black;
+    gap: 25px;
+    padding: 15px;
+    justify-content: center;
+}
+.caixa_principal3{
+    justify-content: center;
+    display: flex;
+    background-color: black;
+    text-align: center;
+    color: white;
+    
+}
+.caixa_principal3 img{
+    border: solid green 2px;
+    border-radius: 25px;
+}
+.caixa_principal4{
+    display: flex;
+    background-color: black;
+    gap: 25px;
+    padding: 15px;
+    justify-content: center;
+
+}
+footer{
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin: auto;
+    width: 90%;
+    margin-top: 20px;
+}
+button{
+    display: flex;
+    justify-content: center;
+    background-color: rgba(0, 128, 0, 0.545);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 15px;
+    border: 1px;
+    margin: auto;
+    border: solid rgba(72, 255, 0, 0.727);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+a{
+    text-decoration: none;
+    text-align: center;
+}
+@media screen and (max-width: 800px) {
+   
+    .card {
+        border: 2px solid rgb(255, 0, 0);
+        background-color: rgba(255, 0, 0, 0.25);
+        width: 300px;
+        border-radius: 0px;
+    }
+
+    .card:hover {
+        border: 1px solid rgb(255, 255, 0);
+        background-color: rgba(255, 255, 0, 0.75);
+        width: 300px;
+        border-radius: 0px;
+    }
+
+    nav {
+        width: 90%;
+    }
+
+}
+
+
