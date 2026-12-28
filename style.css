@@ -80,7 +80,7 @@ h1{
 
 }
 footer{
-    background-color: green;
+    background-color: rgb(108, 7, 93);
     color: white;
     text-align: center;
     padding: 15px;
@@ -91,7 +91,7 @@ footer{
 button{
     display: flex;
     justify-content: center;
-    background-color: rgba(0, 128, 0, 0.545);
+    background-color: rgb(108, 7, 93);
     color: white;
     padding: 12px 25px;
     border-radius: 15px;
